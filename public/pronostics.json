@@ -1,8 +1,47 @@
 {
     "brand": "TRUECRASHBET",
-    "date": "2026-12-06",
-    "updated_at": "2026-12-06T12:55:36.119026+00:00",
+    "date": "2026-12-07",
+    "updated_at": "2026-12-07T14:44:11.946631+00:00",
     "timezone": "UTC",
-    "total": 0,
-    "pronostics": []
+    "total": 2,
+    "pronostics": [
+        {
+            "fixture_id": 19713827,
+            "home": "Viborg FF",
+            "away": "Sønderjyske Fodbold",
+            "country": "Denmark",
+            "flag": "🌍",
+            "league": "Superliga",
+            "round": "17",
+            "date": "07/12",
+            "time": "18:00",
+            "timezone": "UTC",
+            "market": "1N2 / Match",
+            "selection": "Équipe domicile marque \\+1.5",
+            "odds": null,
+            "confidence": 68.0,
+            "exact_score": "",
+            "analysis": "\\[Début de la mise en surbrillance\\] Viborg \\(3e\\) reçoit Sønderjyske \\(12e\\) en difficulté à l'extérieur, favorisant des buts locaux \\[Fin de la mise en surbrillance\\] . [0] [1] [2]",
+            "status": "EN ATTENTE"
+        },
+        {
+            "fixture_id": 19722724,
+            "home": "Hibernian",
+            "away": "Rangers",
+            "country": "Scotland",
+            "flag": "🏴",
+            "league": "Premiership",
+            "round": "17",
+            "date": "07/12",
+            "time": "20:00",
+            "timezone": "UTC",
+            "market": "Total buts",
+            "selection": "Moins de 3.5 buts",
+            "odds": null,
+            "confidence": 68.0,
+            "exact_score": "",
+            "analysis": "\\[Début de la mise en surbrillance\\] Les Rangers solides à l'extérieur face à un Hibernian irrégulier, match fermé attendu \\[Fin de la mise en surbrillance\\] . [0] [1]",
+            "status": "EN ATTENTE"
+        }
+    ]
 }
