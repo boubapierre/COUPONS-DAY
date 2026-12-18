@@ -1,8 +1,28 @@
 {
     "brand": "TRUECRASHBET",
-    "date": "2026-12-17",
-    "updated_at": "2026-12-17T10:47:47.717215+00:00",
+    "date": "2026-12-18",
+    "updated_at": "2026-12-18T10:21:22.599173+00:00",
     "timezone": "UTC",
-    "total": 0,
-    "pronostics": []
+    "total": 1,
+    "pronostics": [
+        {
+            "fixture_id": 19735080,
+            "home": "FC Bayern München",
+            "away": "Werder Bremen",
+            "country": "Germany",
+            "flag": "🇩🇪",
+            "league": "Bundesliga",
+            "round": "14",
+            "date": "18/12",
+            "time": "19:30",
+            "timezone": "UTC",
+            "market": "1N2 / Match",
+            "selection": "Victoire Bayern Munich \\(1X2\\)",
+            "odds": null,
+            "confidence": 72.0,
+            "exact_score": "",
+            "analysis": "Bayern favori \\(72,3 %\\) malgré de lourdes absences; Brême reste sur deux revers. [0] [1]",
+            "status": "EN ATTENTE"
+        }
+    ]
 }
