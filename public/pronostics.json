@@ -1,28 +1,8 @@
 {
     "brand": "TRUECRASHBET",
-    "date": "2026-12-21",
-    "updated_at": "2026-12-21T11:32:58.701085+00:00",
+    "date": "2026-12-22",
+    "updated_at": "2026-12-22T11:00:38.172793+00:00",
     "timezone": "UTC",
-    "total": 1,
-    "pronostics": [
-        {
-            "fixture_id": 19722049,
-            "home": "Chelsea",
-            "away": "Aston Villa",
-            "country": "England",
-            "flag": "🇬🇧",
-            "league": "Premier League",
-            "round": "16",
-            "date": "21/12",
-            "time": "20:00",
-            "timezone": "UTC",
-            "market": "1N2 / Match",
-            "selection": "Double chance \\- Chelsea ou Nul \\(1X\\)",
-            "odds": null,
-            "confidence": 72.0,
-            "exact_score": "",
-            "analysis": "\\[Début de la mise en surbrillance\\] Chelsea favori à domicile \\(46,3 %\\), marge d'erreur prudente face à Aston Villa \\[Fin de la mise en surbrillance\\] . [0]",
-            "status": "EN ATTENTE"
-        }
-    ]
+    "total": 0,
+    "pronostics": []
 }
